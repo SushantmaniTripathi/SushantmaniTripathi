@@ -20,12 +20,14 @@ class Sushant:
 
 <br/>
 
+## Worked On 
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
 - **Agents** :
-  LangGraph · CrewAI · tool-calling loops · persistent memory · async execution
+  LangGraph · tool-calling loops · persistent memory · async execution
 
 - **Retrieval**:
   Chunking · hybrid search · reranking · citation grounding
@@ -86,4 +88,4 @@ class Sushant:
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:24c6dc,50:302b63,100:0f0c29&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:23c6dc,50:302b63,100:0f0c29&section=footer"/>
