@@ -67,6 +67,19 @@ class Sushant:
 
 </div>
 
+<!-- ## GitHub stats
+
+<div align="center"> 
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SushantmaniTripathi&theme=tokyonight" height="180" />
+<img src="https://streak-stats.demolab.com/?user=SushantmaniTripathi&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" height="180" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SushantmaniTripathi&theme=tokyonight" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SushantmaniTripathi&theme=tokyonight" height="180" />
+
+</div>
+
+-->
 <br/>
 
 ## Now (2026)
