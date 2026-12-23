@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="focused-dark.svg">
-    <img alt="Mochi, whose mood follows my commits" src="focused-light.svg" width="1000">
+    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark.svg">
+    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="1000">
   </picture>
 </p>
 
