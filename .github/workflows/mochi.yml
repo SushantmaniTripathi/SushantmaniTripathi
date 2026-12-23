@@ -1,0 +1,17 @@
+name: mochi
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mochi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: sohamd22/mochi-github@v1
+        with:
+          name: Sushant Tripathi
+          role: AI Engineer 
+          fields: Bug . Build . Deploy . Ship 
