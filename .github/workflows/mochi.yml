@@ -13,4 +13,4 @@ jobs:
         with:
           name: Sushant Tripathi
           role: AI Engineer 
-          fields: Bug . Build . Deploy . Ship 
+          fields: Bug . Build . Deploy . Ship . 0 -> 1
