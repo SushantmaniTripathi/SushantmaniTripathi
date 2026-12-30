@@ -9,8 +9,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: sohamd22/mochi-github@v1
+      - name: Set reporting date to yesterday (UTC)
+        id: report-date
+        run: echo "date=$(date -u -d 'yesterday' +'%Y-%m-%d')" >> "$GITHUB_OUTPUT"
+      - uses: SushantmaniTripathi/mochi-github@main
         with:
           name: Sushant Tripathi
           role: AI Engineer 
           fields: Bug . Build . Deploy . Ship . 0 -> 1
+          as-of: ${{ steps.report-date.outputs.date }}
